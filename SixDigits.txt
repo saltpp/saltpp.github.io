@@ -31,11 +31,52 @@
 　これは全てのアプリで有効な設定です。
 
 
+・項目
+　広告 SDK が自動的に取得するその他の情報
+　（IP アドレスとそこから推定されるおおよその位置、広告の表示やタップなどの操作、動作の診断情報）
+
+・取得方法
+　Google Mobile Ads SDK が取得しています。
+
+・利用目的
+　広告 SDK が、広告の掲載、分析、不正防止に使用します。
+
+
+・項目
+　通知の内容（メールや SMS などのアプリが表示する通知の文字列と、そこに含まれるリンク）
+
+・取得方法
+　利用者が Android の設定画面で「通知へのアクセス」を許可した場合に限り、端末に届いた通知を読み取ります。
+
+・利用目的
+　6桁または8桁のワンタイムパスワードを見つけて、クリップボードにコピーするためだけに使用します。
+　広告やユーザーの分析には使用しません。
+
+・リンク先へのアクセス
+　通知にワンタイムパスワードがなく、https のリンクが含まれている場合は、
+　ワンタイムパスワードを取得するために、アプリがそのリンク先にアクセスします。
+
+・保存期間
+　通知の内容、リンク先から取得した内容、ワンタイムパスワードは端末内で処理し、ファイルに保存しません。
+　最後に見つけたワンタイムパスワードのみ、端末のメモリ上に一時的に保持します。
+　これはアプリケーションのプロセスが終了すると消去されます。
+　クリップボードにコピーしたワンタイムパスワードは、貼り付け先などの他のアプリから読み取られる場合があります。
+
+・同意取得の方法
+　Android の設定画面で、利用者が「通知へのアクセス」を許可することで同意を取得します。
+
+
 3.プライバシーポリシーの掲示場所
-・https://saltpp.github.io/SixDigits.txt に掲示
+・https://saltpp.info/fsw/Android/PrivacyPolicy/SixDigits.txt に掲示
 
 
 4.利用者関与の方法
+・通知の内容の利用者関与
+　・取得の中止：Android の設定画面で、このアプリの「通知へのアクセス」をオフにすることで可能です。
+　　　　　　　　（設定→通知→デバイスとアプリの通知。機種により名称が異なります）
+　　　　　　　　アプリケーションをアンインストールすることでも可能です。
+　・削除：開発者は通知の内容を収集・保存していないため、削除の手続きは必要ありません。
+
 ・広告に利用される情報の利用者関与
 　・取得の中止：アプリケーションをアンインストールすることで可能です。
 　・利用の中止：設定→Google→広告→広告のカスタマイズをオプトアウトする
@@ -47,6 +88,10 @@
 ・外部送信・第三者提供
 　以下の広告 SDK が扱う提供先以外に第三者提供することはありません。
 　・Google Mobile Ads SDK
+
+　通知の内容とワンタイムパスワードを、開発者や広告 SDK に送信することはありません。
+　ただし、「2.」に記載したリンク先へのアクセスでは、リンクの URL と、IP アドレスなどの
+　通常の Web アクセスで送られる情報が、リンク先のサーバーに送信されます。
 
 ・情報収集モジュール
 　上記の広告 SDK 以外は組み込んでいません。
@@ -96,11 +141,57 @@ http://www.taosoftware.co.jp/android/android_privacy_policy/
     You can opt out by Settings --> Google --> Ads --> Opt out of Ads Personalization
 
 
+  - User information
+    - Other information automatically collected by the advertising SDK
+      (IP address and the approximate location estimated from it, interactions such as
+       ad views and taps, and diagnostic information)
+
+  - The way to get the information
+    It is collected by Google Mobile Ads SDK.
+
+  - Purpose of use
+    The advertising SDK uses it for advertising, analytics, and fraud prevention.
+
+
+  - User information
+    - Content of notifications
+      (Text of notifications shown by apps such as email and SMS apps, and links in the text)
+
+  - The way to get the information
+    This application reads notifications on the device only if you allow "Notification access"
+    in the Android settings.
+
+  - Purpose of use
+    It is used only to find a 6-digit or 8-digit one-time password (OTP) and copy it to the clipboard.
+    It is not used for advertising or user analytics.
+
+  - Access to links
+    If a notification has no OTP but contains an https link, this application accesses the link
+    to get the OTP.
+
+  - Retention
+    The content of notifications, the content obtained from links, and OTPs are processed on the
+    device and are not saved to files.
+    Only the last OTP found is temporarily kept in the memory of the device, and it is erased when
+    the process of this application ends.
+    An OTP copied to the clipboard may be read by other apps, such as the app you paste it into.
+
+  - Method of acquiring consent
+    Consent is obtained when you allow "Notification access" in the Android settings.
+
+
 3.Location of showing privacy policy
-  https://saltpp.github.io/SixDigits.txt
+  https://saltpp.info/fsw/Android/PrivacyPolicy/SixDigits.txt
 
 
 4.Method of user involvement
+  - User involvement of the content of notifications
+    - To stop reading notifications: Turn off "Notification access" for this app in the Android settings
+      (Settings --> Notifications --> Device & app notifications. The names vary by device.)
+      It is also possible by uninstalling this app
+    - To delete the data: No request is needed because the developer does not collect or store
+      the content of notifications
+
   - User involvement of information used for advertisement
     - To stop getting the AAID: It is possible by uninstalling this app
     - To stop using the AAID: It is possible by Settings --> Google --> Ads --> Opt out of Ads Personalization
@@ -110,6 +201,11 @@ http://www.taosoftware.co.jp/android/android_privacy_policy/
   - External transmission, Third party provision
     This application never use the AAID except for the following advertising SDK
       - Google Mobile Ads SDK
+
+    The content of notifications and OTPs are never sent to the developer or the advertising SDK.
+    However, when this application accesses a link as described in section 2, the URL of the link
+    and information sent in ordinary web access, such as the IP address, are sent to the server
+    of the link.
 
   - Information collection module
     This application doesn't use modules except for above module.
