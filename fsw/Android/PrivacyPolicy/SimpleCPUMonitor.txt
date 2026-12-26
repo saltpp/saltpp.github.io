@@ -1,6 +1,6 @@
 1.アプリケーション名 / 提供者名
 
-　シンプル CPU モニター (Simple CPU monitor) / Salt (塩野 智樹)
+　シンプル CPU モニター (Simple CPU Monitor) / Salt (塩野 智樹)
 
 
 2.アプリケーションで取り扱う利用者情報
@@ -110,7 +110,7 @@ http://www.taosoftware.co.jp/android/android_privacy_policy/
 
 1.Application Name / Publisher
 
-  Simple CPU monitor / Salt (Tomoki Shiono)
+  Simple CPU Monitor / Salt (Tomoki Shiono)
 
 
 2.User information that is treated in this application
