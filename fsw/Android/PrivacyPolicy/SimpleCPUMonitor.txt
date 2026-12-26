@@ -1,0 +1,242 @@
+1.アプリケーション名 / 提供者名
+
+　シンプル CPU モニター (Simple CPU monitor) / Salt (塩野 智樹)
+
+
+2.アプリケーションで取り扱う利用者情報
+
+・項目
+　AAID (Android 広告 ID)
+
+・取得方法
+　以下の広告 SDK が、内部で API を使用して取得しています。
+　　・Google Mobile Ads SDK
+　これ以外の部分で AAID を使用することはありません。
+
+・利用目的
+　広告 SDK が、広告の掲載と効果の測定、分析、不正防止に使用します。
+
+・同意取得の方法
+　法律で必要な地域では、最初の起動時に確認の画面を表示して同意を取得します。
+　選択は、アプリの設定画面の一番下の「広告のプライバシー設定」でいつでも変更できます。
+　それ以外の地域では、同意を取得していません。
+
+・その他
+　Android の設定→Google→広告 で、AAID をリセットまたは削除できます。
+　(機種や Android のバージョンにより名称が異なります)
+　これは全てのアプリで有効な設定です。
+
+
+・項目
+　広告 SDK が自動的に取得するその他の情報
+　（IP アドレスとそこから推定されるおおよその位置、アプリセット ID などの端末やアカウントの識別子、
+　　アプリの起動や広告のタップなどの操作、クラッシュの記録などの動作の診断情報）
+
+・取得方法
+　Google Mobile Ads SDK が取得しています。
+
+・利用目的
+　広告 SDK が、広告の掲載と効果の測定、分析、不正防止に使用します。
+
+
+・項目
+　CPU の負荷とクロック周波数
+
+・取得方法
+　端末内のシステムの記録を読み取ります。
+　測り方に Shizuku を選んだ場合に限り、別のアプリ「Shizuku」を通して /proc/stat を読み取ります。
+　Shizuku を通して読み取るのは /proc/stat だけです。これは CPU 時間などの統計で、個人の情報は含みません。
+
+・利用目的
+　グラフを表示するためだけに使用します。
+
+・保存期間
+　グラフに表示している間だけ端末のメモリ上に保持し、ファイルに保存しません。
+
+
+・項目
+　機種名、Android のバージョン
+
+・取得方法
+　利用者が「この端末を調べて、cpuidleとShizukuの値を比べる」のボタンを押した場合に限り、取得します。
+
+・利用目的
+　測定結果と一緒に画面に表示するためだけに使用します。
+　利用者が表示をタップすると、クリップボードにコピーします。アプリが送信することはありません。
+
+
+・項目
+　アプリの設定（グラフの大きさや位置、測り方など）と、広告についての同意の選択
+
+・保存期間
+　端末内にのみ保存します。アプリのデータを消去するか、アプリをアンインストールすると削除されます。
+
+
+3.プライバシーポリシーの掲示場所
+・https://saltpp.info/fsw/Android/PrivacyPolicy/SimpleCPUMonitor.txt に掲示
+・アプリの設定画面のメニュー→プライバシーポリシー に表示
+
+
+4.利用者関与の方法
+・広告に利用される情報の利用者関与
+　・取得の中止：アプリケーションをアンインストールすることで可能です。
+　・利用の制限：上記の「広告のプライバシー設定」（法律で必要な地域）、または AAID の削除で可能です。
+　・保存と削除：広告 SDK が取得した情報は、Google のポリシーに従って保存、削除されます。
+　　https://policies.google.com/technologies/partner-sites
+
+・それ以外の情報の利用者関与
+　・開発者は情報を収集・保存していないため、削除の手続きは必要ありません。
+
+
+5.外部送信・第三者提供・情報モジュールの有無
+
+・外部送信・第三者提供
+　以下の広告 SDK が、「2.」に記載した情報を Google に送信し、広告のために共有します。
+　・Google Mobile Ads SDK
+　通信は暗号化されています。
+　CPU の負荷、機種名、アプリの設定を、開発者や広告 SDK に送信することはありません。
+
+・情報収集モジュール
+　・Google Mobile Ads SDK
+　・Google User Messaging Platform SDK（同意の確認）
+　これ以外は組み込んでいません。
+
+・広告は設定画面だけに表示します。ほかのアプリの上に重ねるグラフには表示しません。
+
+
+6.問い合わせ窓口
+　saltpp@gmail.com, Tomoki Shiono
+
+
+7.プライバシーポリシーの変更について
+　変更した場合は、「3.」の掲示場所とアプリ内の表示を更新します。
+
+
+8.その他
+このドキュメントは、Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0) で公開されている
+「アンドロイドスマートフォンプライバシーガイドライン by タオ」
+http://www.taosoftware.co.jp/android/android_privacy_policy/
+を参考にさせていただきました。
+
+
+1.Application Name / Publisher
+
+  Simple CPU monitor / Salt (Tomoki Shiono)
+
+
+2.User information that is treated in this application
+
+  - User information
+    - AAID (Android Advertising ID)
+
+  - The way to get the information
+    The following advertising SDK gets the AAID by using API.
+      - Google Mobile Ads SDK
+    Other modules than above don't use the AAID.
+
+  - Purpose of use
+    The advertising SDK uses it to show and measure ads, for analytics, and for fraud prevention.
+
+  - Method of acquiring consent
+    Where the law requires it, this application asks for your consent on its first start.
+    You can change your choice at any time with "Privacy choices for ads" at the bottom of the
+    settings screen.
+    Elsewhere this application doesn't obtain consent.
+
+  - Others
+    You can reset or delete the AAID by Android Settings --> Google --> Ads
+    (The names vary by device and Android version.)
+
+
+  - User information
+    - Other information automatically collected by the advertising SDK
+      (IP address and the approximate location estimated from it, identifiers of the device or
+       account such as the app set ID, interactions such as app launches and ad taps, and
+       diagnostic information such as crash logs)
+
+  - The way to get the information
+    It is collected by Google Mobile Ads SDK.
+
+  - Purpose of use
+    The advertising SDK uses it to show and measure ads, for analytics, and for fraud prevention.
+
+
+  - User information
+    - CPU load and clock speed
+
+  - The way to get the information
+    This application reads them from the records of the system on the device.
+    Only if you choose Shizuku, it reads /proc/stat through the separate app "Shizuku".
+    It reads nothing but /proc/stat through Shizuku. That file holds statistics such as CPU times
+    and no personal information.
+
+  - Purpose of use
+    They are used only to draw the graph.
+
+  - Retention
+    They are kept in the memory of the device only while they are on the graph, and are not saved
+    to files.
+
+
+  - User information
+    - Model name and Android version
+
+  - The way to get the information
+    This application gets them only when you press the button "Report on this phone, and compare
+    cpuidle with Shizuku".
+
+  - Purpose of use
+    They are used only to show them on the screen with the measured values.
+    If you tap that report, it is copied to the clipboard. This application never sends it.
+
+
+  - User information
+    - Settings of this application (such as the size and position of the graph and how to measure),
+      and your choice about ads
+
+  - Retention
+    They are saved only on the device. They are deleted when you clear the data of this application
+    or uninstall it.
+
+
+3.Location of showing privacy policy
+  - https://saltpp.info/fsw/Android/PrivacyPolicy/SimpleCPUMonitor.txt
+  - In the application: menu of the settings screen --> Privacy policy
+
+
+4.Method of user involvement
+  - User involvement of information used for advertisement
+    - To stop getting it: It is possible by uninstalling this app
+    - To limit its use: Use "Privacy choices for ads" described above (where the law requires it),
+      or delete the AAID
+    - Retention and deletion: Google keeps and deletes what the advertising SDK collected under its
+      own policy
+      https://policies.google.com/technologies/partner-sites
+
+  - User involvement of other information
+    - No request for deletion is needed because the developer does not collect or store any
+
+
+5.External transmission, Third party provision, Information collection module
+  - External transmission, Third party provision
+    The following advertising SDK sends the information described in section 2 to Google and shares
+    it for advertising. It is encrypted in transit.
+      - Google Mobile Ads SDK
+
+    CPU load, the model name and the settings of this application are never sent to the developer or
+    the advertising SDK.
+
+  - Information collection module
+    This application doesn't use modules except for the following.
+      - Google Mobile Ads SDK
+      - Google User Messaging Platform SDK (asks for consent)
+
+  - Ads appear only on the settings screen, never in the graph on top of other apps.
+
+
+6.Contact
+  saltpp@gmail.com, Tomoki Shiono
+
+
+7.Changes to this privacy policy
+  When it changes, the locations in section 3 are updated.
