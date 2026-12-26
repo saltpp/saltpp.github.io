@@ -74,7 +74,7 @@
 
 3.プライバシーポリシーの掲示場所
 ・https://saltpp.info/fsw/Android/PrivacyPolicy/SimpleCPUMonitor.txt に掲示
-・アプリの設定画面のメニュー→プライバシーポリシー に表示
+・アプリの設定画面のメニュー→プライバシーポリシー から、このページを開けます
 
 
 4.利用者関与の方法
@@ -109,7 +109,7 @@
 
 
 7.プライバシーポリシーの変更について
-　変更した場合は、「3.」の掲示場所とアプリ内の表示を更新します。
+　変更した場合は、「3.」のページを更新します。
 
 
 8.その他
@@ -201,7 +201,7 @@ http://www.taosoftware.co.jp/android/android_privacy_policy/
 
 3.Location of showing privacy policy
   - https://saltpp.info/fsw/Android/PrivacyPolicy/SimpleCPUMonitor.txt
-  - In the application: menu of the settings screen --> Privacy policy
+  - In the application: menu of the settings screen --> Privacy policy (opens this page)
 
 
 4.Method of user involvement
@@ -239,4 +239,4 @@ http://www.taosoftware.co.jp/android/android_privacy_policy/
 
 
 7.Changes to this privacy policy
-  When it changes, the locations in section 3 are updated.
+  When it changes, the page in section 3 is updated.
