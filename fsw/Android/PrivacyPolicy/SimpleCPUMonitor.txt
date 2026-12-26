@@ -55,17 +55,6 @@
 
 
 ・項目
-　機種名、Android のバージョン
-
-・取得方法
-　利用者が「この端末を調べて、cpuidleとShizukuの値を比べる」のボタンを押した場合に限り、取得します。
-
-・利用目的
-　測定結果と一緒に画面に表示するためだけに使用します。
-　利用者が表示をタップすると、クリップボードにコピーします。アプリが送信することはありません。
-
-
-・項目
 　アプリの設定（グラフの大きさや位置、測り方など）と、広告についての同意の選択
 
 ・保存期間
@@ -94,7 +83,7 @@
 　以下の広告 SDK が、「2.」に記載した情報を Google に送信し、広告のために共有します。
 　・Google Mobile Ads SDK
 　通信は暗号化されています。
-　CPU の負荷、機種名、アプリの設定を、開発者や広告 SDK に送信することはありません。
+　CPU の負荷、アプリの設定を、開発者や広告 SDK に送信することはありません。
 
 ・情報収集モジュール
 　・Google Mobile Ads SDK
@@ -179,18 +168,6 @@ http://www.taosoftware.co.jp/android/android_privacy_policy/
 
 
   - User information
-    - Model name and Android version
-
-  - The way to get the information
-    This application gets them only when you press the button "Report on this phone, and compare
-    cpuidle with Shizuku".
-
-  - Purpose of use
-    They are used only to show them on the screen with the measured values.
-    If you tap that report, it is copied to the clipboard. This application never sends it.
-
-
-  - User information
     - Settings of this application (such as the size and position of the graph and how to measure),
       and your choice about ads
 
@@ -223,7 +200,7 @@ http://www.taosoftware.co.jp/android/android_privacy_policy/
     it for advertising. It is encrypted in transit.
       - Google Mobile Ads SDK
 
-    CPU load, the model name and the settings of this application are never sent to the developer or
+    CPU load and the settings of this application are never sent to the developer or
     the advertising SDK.
 
   - Information collection module
