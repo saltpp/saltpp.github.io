@@ -51,7 +51,7 @@
 　グラフを表示するためだけに使用します。
 
 ・保存期間
-　グラフに表示している間だけ端末のメモリ上に保持し、ファイルに保存しません。
+　グラフを表示している間だけ、端末のメモリ上に保持し、ファイルに保存しません。
 
 
 ・項目
@@ -163,7 +163,7 @@ http://www.taosoftware.co.jp/android/android_privacy_policy/
     They are used only to draw the graph.
 
   - Retention
-    They are kept in the memory of the device only while they are on the graph, and are not saved
+    They are kept in the memory of the device only while the graph is shown, and are not saved
     to files.
 
 
