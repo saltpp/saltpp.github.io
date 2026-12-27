@@ -133,7 +133,7 @@ Yokero プライバシーポリシー (Privacy Policy)
 　・Google User Messaging Platform SDK（同意の確認）
 　これ以外は組み込んでいません。Firebase とは、SDK を組み込まずに直接通信しています。
 
-・広告はタイトル画面だけに表示します。プレイ中には表示しません。
+・広告はタイトル画面と、そこで流れるデモの間だけに表示します。プレイ中には表示しません。
 
 
 6.問い合わせ窓口
@@ -293,7 +293,7 @@ http://www.taosoftware.co.jp/android/android_privacy_policy/
       - Google User Messaging Platform SDK (asks for consent)
     This application communicates with Firebase directly, without including its SDK.
 
-  - Ads appear only on the title screen, never during play.
+  - Ads appear only on the title screen and during the demo shown there, never during play.
 
 
 6.Contact
