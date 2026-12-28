@@ -88,9 +88,25 @@ Yokero プライバシーポリシー (Privacy Policy)
 
 
 ・項目
+　ランキングの名前の通報
+　（通報する人のメールアドレスと、メールに書かれた内容。
+　　通報される記録の名前、得点、ランキングの表の名前、匿名の利用者 ID は、アプリがメールに書き込みます）
+
+・取得方法
+　ランキングの画面で通報を選ぶと、メールアプリに「6.」の窓口へのメールが用意されます。
+　利用者がメールアプリで送信した場合に限り取得します。
+
+・利用目的
+　通報された名前の確認と、返信に使用します。
+
+・保存期間
+　対応に必要な間、保存します。「6.」の窓口に削除を依頼できます。
+
+
+・項目
 　端末内に保存する情報
 　（ランキングの名前と自己ベスト、匿名の利用者 ID とログインの情報、ハイスコアとその操作の記録、
-　　広告についての同意の選択）
+　　名前を非表示にした人の匿名の利用者 ID、広告についての同意の選択）
 
 ・保存期間
 　アプリのデータを消去するか、アプリをアンインストールすると、端末内から削除されます。
@@ -244,9 +260,27 @@ http://www.taosoftware.co.jp/android/android_privacy_policy/
 
 
   - User information
+    - Reports of names in the ranking
+      (your email address and what is written in the email. This application fills in the name,
+       score, ranking table and anonymous user ID of the reported record)
+
+  - The way to get the information
+    When you choose to report a name on the ranking screen, an email to the contact in section 6
+    is prepared in your email app. It is obtained only if you send it from there.
+
+  - Purpose of use
+    It is used to check the reported name and to reply to you.
+
+  - Retention
+    It is kept as long as needed to handle the report. You can ask for its deletion by emailing
+    the contact in section 6.
+
+
+  - User information
     - Information saved on the device
       (your name and best scores for the ranking, the anonymous user ID and sign-in information,
-       the high score and its replay, and your choice about ads)
+       the high score and its replay, the anonymous user IDs of players whose names you have
+       hidden, and your choice about ads)
 
   - Retention
     It is deleted from the device when you clear the data of this application or uninstall it.
